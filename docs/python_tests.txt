@@ -1,0 +1,12 @@
+test_artificial_holdout_counts (test_model.TestTeachingModel.test_artificial_holdout_counts) ... ok
+test_explanation_reconstructs_probability (test_model.TestTeachingModel.test_explanation_reconstructs_probability) ... ok
+test_prediction_deterministic_and_bounded (test_model.TestTeachingModel.test_prediction_deterministic_and_bounded) ... ok
+test_reject_missing_nonfinite_and_bool (test_model.TestTeachingModel.test_reject_missing_nonfinite_and_bool) ... ok
+test_reject_outside_demo_dti (test_model.TestTeachingModel.test_reject_outside_demo_dti) ... ok
+test_reject_protected_or_unknown_field (test_model.TestTeachingModel.test_reject_protected_or_unknown_field) ... ok
+test_valid_schema (test_model.TestTeachingModel.test_valid_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK

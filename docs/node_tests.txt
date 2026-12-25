@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> intelligent-credit-scoring-demo@1.0.0 test
+> node --test tests/api.test.mjs
+
+✔ health confirms Node, SQLite and Python (2146.477507ms)
+✔ model documents artificial data only (23.009995ms)
+✔ valid assessment returns synthetic probability, DTI and explanation (22.104902ms)
+✔ history and detail retrieve the persisted SQLite record (7.586405ms)
+✔ unknown demographic field, missing field and excessive DTI rejected without storage (17.354252ms)
+✔ malformed JSON and wrong content type rejected (5.546518ms)
+✔ audit event created atomically with exactly one valid assessment (2.359135ms)
+✔ API unknown route returns 404 (2.142798ms)
+✔ built React entry point is served (3.430565ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2569.96282
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

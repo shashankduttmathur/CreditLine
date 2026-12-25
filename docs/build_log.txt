@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> intelligent-credit-scoring-demo@1.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 28 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.30 kB
+dist/assets/index-VIgbSvc9.css    7.77 kB │ gzip:  2.37 kB
+dist/assets/index-wx7Wj0QR.js   235.13 kB │ gzip: 73.33 kB
+✓ built in 2.14s
